@@ -17,7 +17,6 @@ Export .ics and Backup/Import JSON.
 
 # React + Vite
 
-# Homework Reminder
 
 React + Vite + Tailwind v4 app for tracking assignments with browser alerts and .ics export.
 
